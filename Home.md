@@ -45,7 +45,7 @@ A plant can be configured to **ignore biome rate with greenhouse**, or not. If b
 
 This means that with greenhouse you can grow some plants in any biome, althoug with longer growth time. Other plants get better growth time in some (non-ideal) biomes. Some plants cannot ever be grown out of their configured biomes.
 
-To grow pumpkins and melons with greenhouse, place the glowstone block adjacent *to the free block where the fruit block will grow**, and block all other free spots so that the fruit can only grow next to glowstone.
+To grow pumpkins and melons with greenhouse, place the glowstone block adjacent *to the free block where the fruit block will grow*, and block all other free spots so that the fruit can only grow next to glowstone.
 
 ##Persistence
 In vanilla minecraft, when an area is unloaded from memory, it won't be processed and so plants will not grow. An area is unloaded if no players are near it. This leads to the necessity for players to "AFK" (sitting around idle) their farms to produce. This has a negative effect on the server, since this obviously increases processing spent in a useless way and it also isn't beneficial to gameplay in any way.
