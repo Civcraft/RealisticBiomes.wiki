@@ -39,11 +39,11 @@ Plants may have a soil bonus (see the column with tower icon in the spreadsheet)
 Most plants need full sunlight, which is only achieved if it has direct exposure to sky, or at most through transparent blocks such as glass. If the plant is not at full sunlight, a penalty is applied. It may have an extra penalty or boost configured. Netherwarts are the only plants that don't receive a penalty and even get a boost for not being at full sunlight level.
 
 ##Greenhouse
-You can place a glowstone or redstone-lamp block **adjacent** to most plants to improve their growth **if they are not at ideal biome and light conditions**. This means that it is almost always preferrable to grow a plant in their respective biome, but you can still achieve growth elsewhere.
+You can place a glowstone or redstone-lamp block **adjacent** to, or **directly above** most plants to improve their growth **if they are not at ideal biome and light conditions**. This means that it is almost always preferrable to grow a plant in their respective biome, but you can still achieve growth elsewhere.
 
 A plant can be configured to **ignore biome rate with greenhouse**, or not. If biome is ignored, then the biome it is in does not matter and the base rate is used.
 
-This means that with greenhouse you can grow some plants in any biome, althoug with longer growth time. Other plants get better growth time in some (non-ideal) biomes. Some plants cannot ever be grown out of their configured biomes.
+This means that with greenhouse you can grow some plants in any biome, althoug with longer growth time. Some plants cannot ever be grown out of their configured biomes.
 
 To grow pumpkins and melons with greenhouse, place the glowstone block adjacent *to the free block where the fruit block will grow*, and block all other free spots so that the fruit can only grow next to glowstone.
 
