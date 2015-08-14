@@ -48,7 +48,7 @@ This means that with greenhouse you can grow some plants in any biome, althoug w
 To grow pumpkins and melons with greenhouse, place the glowstone block adjacent *to the free block where the fruit block will grow*, and block all other free spots so that the fruit can only grow next to glowstone.
 
 ##Persistence
-In vanilla minecraft, when an area is unloaded from memory, it won't be processed and so plants will not grow. An area is unloaded if no players are near it. This leads to the necessity for players to "AFK" (sitting around idle) their farms to produce. This has a negative effect on the server, since this obviously increases processing spent in a useless way and it also isn't beneficial to gameplay in any way.
+In vanilla minecraft, when an area is unloaded from memory, it won't be processed and so plants will not grow. An area is unloaded if no players are near it. This leads to the necessity for players to "AFK" (sitting around idle) their farms to produce. This has a negative effect on the server, since this obviously increases processing spent in a useless way and it also isn't beneficial to gameplay in any way. It also has a negative effect on balance between players who can spend time idling or idling with a secondary account, and those that cannot.
 
 RealisticBiomes introduces **persistence**: when an area unloads (no players around or disconnection), the plants in it are saved to disk with their current growth progress and unload time. Then when the area is loaded again (players approaching or connecting), the plants are updated to their growth progress counting the offline time, as if the plants had been loaded all the time. Thus the need to AFK farms is eliminated.
 
